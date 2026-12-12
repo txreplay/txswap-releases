@@ -13,15 +13,24 @@ window.TXSWAP_RELEASES = {
   repo: "txreplay/txswap-releases",
 
   fallback: {
-    version: "0.6.2",
+    version: "0.6.3",
     date: "2026-12-12",
-    file: "txswap-0.6.2.apk",
+    file: "txswap-0.6.3.apk",
     size: 55661947,
-    sha256: "c992c88ef4d1cc0df01e4c34b97b918b21dcb4aa495f13c960888504938e11c8",
+    sha256: "aad7a09d63a397a3d9714631957ec037aa1002cc95bb828d4918320d51da578d",
   },
 
   // kind : "new" (Nouveau), "better" (Amélioré), "fix" (Corrigé)
   changelog: [
+    {
+      version: "0.6.3",
+      date: "2026-12-12",
+      title: "Les cotes, tout de suite",
+      items: [
+        ["better", "Recherche : les cotes s'affichent en même temps que les résultats, et restent visibles hors-ligne. Elles viennent du relevé de la nuit, enregistré sur l'appareil ; la fiche garde la cote en direct."],
+        ["better", "Les liens Cardmarket ouvrent le site en français."],
+      ],
+    },
     {
       version: "0.6.2",
       date: "2026-12-12",
