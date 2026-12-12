@@ -13,15 +13,78 @@ window.TXSWAP_RELEASES = {
   repo: "txreplay/txswap-releases",
 
   fallback: {
-    version: "0.3.0",
-    date: "2026-10-04",
-    file: "txswap-0.3.0.apk",
-    size: 54817782,
-    sha256: "550a7f881609ddc2ab8837aaa38cda4f5b536008de28aaa20862b015fc85fff3",
+    version: "0.6.2",
+    date: "2026-12-12",
+    file: "txswap-0.6.2.apk",
+    size: 55661947,
+    sha256: "c992c88ef4d1cc0df01e4c34b97b918b21dcb4aa495f13c960888504938e11c8",
   },
 
   // kind : "new" (Nouveau), "better" (Amélioré), "fix" (Corrigé)
   changelog: [
+    {
+      version: "0.6.2",
+      date: "2026-12-12",
+      title: "Le clavier s'efface",
+      items: [
+        ["fix", "Agrandir une carte ferme le clavier : il cachait le bas de la carte et les boutons + Moi / + Toi."],
+      ],
+    },
+    {
+      version: "0.6.1",
+      date: "2026-12-12",
+      title: "L'appui long, sur toute la ligne",
+      items: [
+        ["fix", "Recherche : l'appui long répond sur toute la ligne d'un résultat, et plus seulement sur sa vignette."],
+      ],
+    },
+    {
+      version: "0.6.0",
+      date: "2026-12-11",
+      title: "Ajouter sans quitter la recherche",
+      items: [
+        ["new", "Recherche : un appui long agrandit la carte avec + Moi / + Toi dessous. Glisse sur un côté et relâche : elle est dans l'échange."],
+        ["new", "Échange : depuis la fiche d'une carte, un glissement passe à la carte suivante ou précédente du même côté."],
+        ["new", "Une croix vide le prix convenu d'un tap."],
+        ["better", "Quitter la recherche vide le nom, le numéro, l'extension et la rareté. La langue et le tri sont gardés."],
+        ["better", "Foudre Noire et Flamme Blanche ont chacune leur code : EV10.5 BLK et EV10.5 WHT."],
+        ["better", "Les images ne se chargent que depuis les sources connues de l'app, toujours en HTTPS."],
+      ],
+    },
+    {
+      version: "0.5.0",
+      date: "2026-12-09",
+      title: "L'échange s'équilibre",
+      items: [
+        ["new", "État de chaque carte dans un échange, avec une décote appliquée à sa cote."],
+        ["new", "Combinaison équilibrée : l'app propose lesquelles de tes cartes compensent le mieux l'autre côté."],
+        ["new", "Les cartes d'un échange se trient par prix, rareté ou extension, ou se rangent à la main."],
+        ["new", "Scan en rafale : choisis un côté, chaque carte identifiée y part directement."],
+        ["new", "Une vibration signale chaque carte identifiée, et « Annuler » rattrape le dernier ajout pendant quelques secondes."],
+        ["new", "Un tap sur l'image d'une fiche agrandit la carte, pour lire son texte."],
+        ["new", "La cote de chaque variante s'affiche là où on la choisit."],
+        ["new", "Filtre des extensions : le symbole et le code de chaque extension."],
+        ["new", "Les Dresseurs et Énergies japonais affichent leur nom traduit, quand il est connu."],
+        ["better", "Le catalogue se met à jour tout seul au lancement ; le nouveau sert au démarrage suivant."],
+        ["better", "Les filtres s'ouvrent sur le choix en cours, et les raretés absentes d'une langue sont grisées."],
+        ["fix", "Une holo rare sans version normale affiche sa propre cote, et non celle de sa reverse."],
+        ["fix", "Un deuxième exemplaire de la même carte est bien reconnu au scan."],
+        ["fix", "Un catalogue téléchargé illisible ne bloque plus l'app : elle revient à celui d'origine."],
+      ],
+    },
+    {
+      version: "0.4.0",
+      date: "2026-10-07",
+      title: "Chercher dans toutes les langues",
+      items: [
+        ["new", "Recherche : tape le nom en français, en anglais ou en japonais, quelle que soit la langue des cartes affichées."],
+        ["new", "Recherche : tri par date ou par cote, dans les deux sens, et par numéro dans une extension. Les cotes sont relevées chaque nuit et le tri marche ensuite hors-ligne."],
+        ["better", "Beaucoup moins de cartes sans image, surtout en japonais. Celles qui restent affichent leur rareté, leur numéro et leur extension."],
+        ["better", "Des milliers de cartes de plus ont un lien Cardmarket exact."],
+        ["fix", "La liste des résultats garde sa position au retour d'une fiche."],
+        ["fix", "Les noms d'espèces retrouvent leurs accents : Évoli, et non Evoli."],
+      ],
+    },
     {
       version: "0.3.0",
       date: "2026-10-04",
