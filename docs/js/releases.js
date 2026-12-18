@@ -13,15 +13,28 @@ window.TXSWAP_RELEASES = {
   repo: "txreplay/txswap-releases",
 
   fallback: {
-    version: "0.6.3",
-    date: "2026-12-12",
-    file: "txswap-0.6.3.apk",
-    size: 55661947,
-    sha256: "aad7a09d63a397a3d9714631957ec037aa1002cc95bb828d4918320d51da578d",
+    version: "0.7.0",
+    date: "2026-12-18",
+    file: "txswap-0.7.0.apk",
+    size: 44320064,
+    sha256: "6f7b546df752beb97f5fd590a1bd3634d8096916b07e4fc124c9fcb9d78bacbb",
   },
 
   // kind : "new" (Nouveau), "better" (Amélioré), "fix" (Corrigé)
   changelog: [
+    {
+      version: "0.7.0",
+      date: "2026-12-18",
+      title: "Tes cartes, prêtes à échanger",
+      items: [
+        ["new", "Mes cartes : un onglet pour la liste des cartes que tu proposes, avec leur tirage, leur état et leur cote du jour. Remplis-la en rafale au scanner, depuis la recherche ou depuis une fiche."],
+        ["new", "Dans un échange, choisis tes cartes directement dans cette liste, sans les scanner à nouveau. Une fois l'échange conclu, celles que tu as cédées en sortent toutes seules."],
+        ["new", "Sauvegarde : exporte tes échanges, tes cartes et tes réglages dans un fichier, depuis les réglages. Le même fichier se restaure sur Android et sur iPhone, et n'ajoute que ce qui manque."],
+        ["better", "Les réglages ont leur onglet dans la barre du bas."],
+        ["better", "Android : l'app est plus légère, 42 Mo à télécharger au lieu de 53."],
+        ["better", "iPhone : le catalogue n'alourdit plus la sauvegarde iCloud."],
+      ],
+    },
     {
       version: "0.6.3",
       date: "2026-12-12",
