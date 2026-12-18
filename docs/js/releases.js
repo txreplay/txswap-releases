@@ -13,15 +13,31 @@ window.TXSWAP_RELEASES = {
   repo: "txreplay/txswap-releases",
 
   fallback: {
-    version: "0.7.0",
+    version: "0.8.0",
     date: "2026-12-18",
-    file: "txswap-0.7.0.apk",
-    size: 44320064,
-    sha256: "6f7b546df752beb97f5fd590a1bd3634d8096916b07e4fc124c9fcb9d78bacbb",
+    file: "txswap-0.8.0.apk",
+    size: 44336448,
+    sha256: "b1221d67aa9f80e1c745a4c94958e07a64771ecdb2b546bb7b6bde5ecc710d16",
   },
 
   // kind : "new" (Nouveau), "better" (Amélioré), "fix" (Corrigé)
   changelog: [
+    {
+      version: "0.8.0",
+      date: "2026-12-18",
+      title: "Le prix que tu as vu",
+      items: [
+        ["new", "Prix relevé : la cote Cardmarket mélange toutes les langues. Note sur la fiche le prix vu dans la langue de ta carte, il remplace la cote dans l'app et dans tes échanges en cours. Chaque prix reste daté dans un historique."],
+        ["new", "Recherchées : une deuxième liste dans « Mes cartes », pour celles que tu cherches. L'app te les signale au scan, sur la fiche et à l'ajout, et elles quittent la liste quand un échange conclu te les apporte."],
+        ["new", "Un commentaire libre sur chaque carte, que toi seul vois. Il remplace l'état et sa décote : tes anciens états deviennent des commentaires, et les totaux des échanges conclus ne changent pas."],
+        ["new", "Mes cartes se trie par ajout, prix, rareté ou série."],
+        ["better", "Les liens Cardmarket ouvrent les offres des vendeurs français, en état Excellent ou mieux."],
+        ["better", "La liste des échanges affiche le total de chaque côté, échanges conclus compris."],
+        ["better", "Après un ajout, « Voir » ouvre l'échange du côté où la carte a été posée."],
+        ["better", "Passer d'une page à l'autre est plus rapide : un glissement court remplace le fondu."],
+        ["fix", "Recherche : quatre raretés manquaient dans le filtre."],
+      ],
+    },
     {
       version: "0.7.0",
       date: "2026-12-18",
