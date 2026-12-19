@@ -13,15 +13,26 @@ window.TXSWAP_RELEASES = {
   repo: "txreplay/txswap-releases",
 
   fallback: {
-    version: "0.9.0",
+    version: "0.9.1",
     date: "2026-12-19",
-    file: "txswap-0.9.0.apk",
+    file: "txswap-0.9.1.apk",
     size: 44385600,
-    sha256: "8f8560ce95b66221b46eb76658a58692d4eb36399304bef5dfa34d0670d62a76",
+    sha256: "4834c4722280449c99b8969ec23b2c320658b198ade8e1229d4a66595fa0068f",
   },
 
   // kind : "new" (Nouveau), "better" (Amélioré), "fix" (Corrigé)
   changelog: [
+    {
+      version: "0.9.1",
+      date: "2026-12-19",
+      title: "La bonne clé pour TCGGO",
+      items: [
+        ["fix", "Prix TCGGO : l'app passe par « TCG Pricing API ». Si ta clé était refusée, vérifie que c'est bien l'abonnement que tu as pris : le bouton « Obtenir une clé » y mène."],
+        ["new", "Réglages TCGGO : le nombre de requêtes qu'il te reste, selon RapidAPI."],
+        ["better", "La liste des échanges aligne les totaux à droite, et l'écart s'affiche en euros."],
+        ["fix", "Barre du bas : toucher le mot « Scanner » ouvre le viseur, et plus la carte cachée derrière."],
+      ],
+    },
     {
       version: "0.9.0",
       date: "2026-12-19",
