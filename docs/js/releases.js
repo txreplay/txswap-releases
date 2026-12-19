@@ -13,15 +13,25 @@ window.TXSWAP_RELEASES = {
   repo: "txreplay/txswap-releases",
 
   fallback: {
-    version: "0.10.0",
+    version: "0.10.1",
     date: "2026-12-19",
-    file: "txswap-0.10.0.apk",
-    size: 44385600,
-    sha256: "c4bae0137849b1e8540df3088e373f561e45e3c0c945c06ac81985ad9c321528",
+    file: "txswap-0.10.1.apk",
+    size: 44385596,
+    sha256: "6500f7d222f8ed8269f36006a152b91d4e785999f31e0a7a21f182ba9d5157a5",
   },
 
   // kind : "new" (Nouveau), "better" (Amélioré), "fix" (Corrigé)
   changelog: [
+    {
+      version: "0.10.1",
+      date: "2026-12-19",
+      title: "Une fiche plus courte",
+      items: [
+        ["better", "Fiche : le commentaire et le retrait de la carte passent en deux icônes, en haut. Les prix remontent d'autant, et ton commentaire se lit sous l'image."],
+        ["better", "« Mon prix » se saisit et se modifie sur sa propre ligne."],
+        ["better", "Partage en image : chaque carte montre son prix, sans dire s'il est négocié ou d'où vient la cote."],
+      ],
+    },
     {
       version: "0.10.0",
       date: "2026-12-19",
