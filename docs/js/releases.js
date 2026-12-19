@@ -13,15 +13,29 @@ window.TXSWAP_RELEASES = {
   repo: "txreplay/txswap-releases",
 
   fallback: {
-    version: "0.8.0",
-    date: "2026-12-18",
-    file: "txswap-0.8.0.apk",
-    size: 44336448,
-    sha256: "b1221d67aa9f80e1c745a4c94958e07a64771ecdb2b546bb7b6bde5ecc710d16",
+    version: "0.9.0",
+    date: "2026-12-19",
+    file: "txswap-0.9.0.apk",
+    size: 44385600,
+    sha256: "8f8560ce95b66221b46eb76658a58692d4eb36399304bef5dfa34d0670d62a76",
   },
 
   // kind : "new" (Nouveau), "better" (Amélioré), "fix" (Corrigé)
   changelog: [
+    {
+      version: "0.9.0",
+      date: "2026-12-19",
+      title: "Ton prix, dans ta langue",
+      items: [
+        ["new", "Prix estimé : donne ton prix à chacune de tes cartes, et à celles que tu recherches. Il remplace la cote dans tes listes et devient le prix convenu dès que la carte entre dans un échange."],
+        ["new", "Prix TCGGO, en option : avec ta propre clé RapidAPI, demande d'un bouton l'offre la plus basse en français ou en anglais, pour une carte ou pour tout un échange. Le prix est gardé avec sa date, et un prix trop éloigné de la cote Cardmarket n'est pas compté."],
+        ["new", "Mes cartes : une barre de recherche et des filtres par rareté, extension et langue, ou pour voir seulement les cartes qui ne sont dans aucun échange. Les mêmes quand tu choisis des cartes depuis un échange."],
+        ["new", "Dans un échange, « Mes recherches » pose du côté Toi les cartes que tu cherches, comme « Mes cartes » du tien."],
+        ["better", "La liste des échanges montre ton total et, juste à côté, ce que tu y gagnes ou y perds."],
+        ["better", "Dans un échange, scanner, recherche et produit libre tiennent sur une seule ligne d'icônes : plus de place pour les cartes."],
+        ["better", "Sur la fiche, les prix Cardmarket tiennent en moins de lignes, sur deux colonnes."],
+      ],
+    },
     {
       version: "0.8.0",
       date: "2026-12-18",
