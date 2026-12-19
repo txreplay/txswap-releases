@@ -13,15 +13,28 @@ window.TXSWAP_RELEASES = {
   repo: "txreplay/txswap-releases",
 
   fallback: {
-    version: "0.9.1",
+    version: "0.10.0",
     date: "2026-12-19",
-    file: "txswap-0.9.1.apk",
+    file: "txswap-0.10.0.apk",
     size: 44385600,
-    sha256: "4834c4722280449c99b8969ec23b2c320658b198ade8e1229d4a66595fa0068f",
+    sha256: "c4bae0137849b1e8540df3088e373f561e45e3c0c945c06ac81985ad9c321528",
   },
 
   // kind : "new" (Nouveau), "better" (Amélioré), "fix" (Corrigé)
   changelog: [
+    {
+      version: "0.10.0",
+      date: "2026-12-19",
+      title: "D'où vient ce prix ?",
+      items: [
+        ["new", "Sur la fiche, dans tes listes et tes échanges, chaque prix dit d'où il vient : « Mon prix », « TCGGO » ou « Cardmarket », chacun sa couleur. Une coche verte quand il est à jour, sinon son âge."],
+        ["new", "Mon prix : une seule saisie remplace le prix estimé et le prix relevé. Tes estimations sont reprises ; si la carte avait déjà un autre prix, l'estimation passe en commentaire."],
+        ["new", "TCGGO : un bouton demande d'un coup les prix de « À échanger » ou de « Recherchées », et annonce avant combien de requêtes il coûte."],
+        ["better", "Entre ton prix et celui de TCGGO, c'est le plus récent qui compte, dans tes listes comme dans tes échanges en cours."],
+        ["better", "Fiche : le prix retenu en grand, les autres juste dessous, et le détail Cardmarket à déplier."],
+        ["better", "Réglages : plus de source à choisir. Les cotes viennent de Cardmarket, et une clé suffit pour ajouter TCGGO."],
+      ],
+    },
     {
       version: "0.9.1",
       date: "2026-12-19",
