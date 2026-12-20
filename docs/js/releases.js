@@ -13,15 +13,26 @@ window.TXSWAP_RELEASES = {
   repo: "txreplay/txswap-releases",
 
   fallback: {
-    version: "0.10.1",
-    date: "2026-12-19",
-    file: "txswap-0.10.1.apk",
-    size: 44385596,
-    sha256: "6500f7d222f8ed8269f36006a152b91d4e785999f31e0a7a21f182ba9d5157a5",
+    version: "0.11.0",
+    date: "2026-12-20",
+    file: "txswap-0.11.0.apk",
+    size: 44451315,
+    sha256: "6ab73352062550b0c6be4c302dad042e39a04b3361c03fbdba43c19f6e9c51df",
   },
 
   // kind : "new" (Nouveau), "better" (Amélioré), "fix" (Corrigé)
   changelog: [
+    {
+      version: "0.11.0",
+      date: "2026-12-20",
+      title: "Plusieurs cartes d'un coup",
+      items: [
+        ["new", "« + Ajouter » : le même menu dans À échanger, Recherchées et de chaque côté d'un échange, pour chercher, scanner à la suite, coller une liste ou importer des captures."],
+        ["new", "Liste ou captures : tout est lu sur ton téléphone, puis tu relis avant d'ajouter. Seules les cartes reconnues sans hésitation sont cochées, et une seule annulation retire tout l'import."],
+        ["better", "Fiche : le prix TCGGO a sa propre ligne, avec le bouton pour le demander ou l'actualiser juste à côté."],
+        ["fix", "Scan : quand plusieurs cartes sont proposées, la liste reste affichée le temps de choisir, même si tu bouges le téléphone."],
+      ],
+    },
     {
       version: "0.10.1",
       date: "2026-12-19",
