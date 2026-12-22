@@ -25,6 +25,15 @@
       },
       "versions": [
         {
+          "version": "0.13.0",
+          "buildVersion": "1300",
+          "date": "2026-12-22",
+          "localizedDescription": "txSwap 0.13.0 — le détail est dans le journal des versions du site.",
+          "downloadURL": "https://github.com/txreplay/txswap-releases/releases/download/v0.13.0/txswap-0.13.0.ipa",
+          "size": 21895178,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.12.0",
           "buildVersion": "1200",
           "date": "2026-12-21",
