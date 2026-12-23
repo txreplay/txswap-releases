@@ -13,15 +13,58 @@ window.TXSWAP_RELEASES = {
   repo: "txreplay/txswap-releases",
 
   fallback: {
-    version: "0.11.0",
-    date: "2026-12-20",
-    file: "txswap-0.11.0.apk",
-    size: 44451315,
-    sha256: "6ab73352062550b0c6be4c302dad042e39a04b3361c03fbdba43c19f6e9c51df",
+    version: "0.15.0",
+    date: "2026-12-23",
+    file: "txswap-0.15.0.apk",
+    size: 45209255,
+    sha256: "47466e85da009238d77c7e718776738eaa85547454ac79b4ac85576eafd17f78",
   },
 
   // kind : "new" (Nouveau), "better" (Amélioré), "fix" (Corrigé)
   changelog: [
+    {
+      version: "0.15.0",
+      date: "2026-12-23",
+      title: "Mes cartes, à ta façon",
+      items: [
+        ["new", "Mes cartes : règle le nombre d'exemplaires avec − et + depuis la fiche. Un exemplaire posé dans un échange n'est jamais retiré."],
+        ["new", "Donne ton propre nom à un coffret, d'un tap sur le crayon : il s'affiche dans tes listes, tes échanges et le récap partagé. Un texte libre se renomme aussi."],
+        ["new", "« Mon prix » pour les coffrets, par langue et avec son historique. Tes valeurs déjà saisies sont reprises ; celles qui ne comptaient plus passent en commentaire."],
+        ["new", "TCGGO : l'icône d'actualisation demande tous les prix d'un coup, ceux des deux côtés d'un échange ou de tes deux listes, ou d'un seul côté. Le nombre de requêtes est annoncé avant."],
+        ["new", "Les prix TCGGO passent d'un appareil à l'autre avec la synchro, sans nouvelle requête, et s'affichent même sans clé."],
+        ["better", "Échange : « Combler » se place à côté de l'écart, pour compléter en cash ou équilibrer avec tes cartes. La liste gagne de la place."],
+        ["better", "Synchro : mets à jour tous tes appareils. Ceux restés en 0.14.0 attendent leur mise à jour pour se synchroniser, sans rien perdre."],
+      ],
+    },
+    {
+      version: "0.14.0",
+      date: "2026-12-23",
+      title: "Le même txSwap partout",
+      items: [
+        ["new", "Synchro : avec un compte Google, facultatif, tes échanges, tes listes et tes prix passent tout seuls d'un appareil à l'autre. Hors-ligne, tes changements partent au retour du réseau."],
+        ["new", "Catalogue : les cartes McDonald's 2026, et des cartes françaises qui manquaient."],
+        ["better", "Réglages : la synchro et la sauvegarde dans un fichier sont réunies, et la version de l'app s'affiche en bas."],
+      ],
+    },
+    {
+      version: "0.13.0",
+      date: "2026-12-22",
+      title: "Coffrets, accessoires et cash",
+      items: [
+        ["new", "Les coffrets entrent dans tes listes et tes échanges, avec leur cote Cardmarket en français et en anglais."],
+        ["new", "Texte libre : ajoute à tes listes ce qui n'est pas au catalogue, un classeur ou des sleeves, avec sa valeur si tu veux."],
+        ["new", "Échange : complète l'écart en cash."],
+        ["new", "Recherchées : indique combien d'exemplaires tu cherches."],
+      ],
+    },
+    {
+      version: "0.12.0",
+      date: "2026-12-21",
+      title: "Une sauvegarde en ligne",
+      items: [
+        ["new", "Compte Google, facultatif : garde une sauvegarde de tes échanges et de tes cartes en ligne, pour la retrouver sur un autre appareil."],
+      ],
+    },
     {
       version: "0.11.0",
       date: "2026-12-20",
