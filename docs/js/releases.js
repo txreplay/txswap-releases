@@ -13,15 +13,33 @@ window.TXSWAP_RELEASES = {
   repo: "txreplay/txswap-releases",
 
   fallback: {
-    version: "0.15.0",
+    version: "0.16.0",
     date: "2026-12-23",
-    file: "txswap-0.15.0.apk",
-    size: 45209255,
-    sha256: "47466e85da009238d77c7e718776738eaa85547454ac79b4ac85576eafd17f78",
+    file: "txswap-0.16.0.apk",
+    size: 45741771,
+    sha256: "b74e636597994ed2eb9384a59e92e11b6978550f3da9cf713beaf378936e2247",
   },
 
   // kind : "new" (Nouveau), "better" (Amélioré), "fix" (Corrigé)
   changelog: [
+    {
+      version: "0.16.0",
+      date: "2026-12-23",
+      title: "Partage et compare tes listes",
+      items: [
+        ["new", "Mes cartes : partage « À échanger » ou « Recherchées » en texte ou en image, avec ou sans les prix. Ce que tu as filtré est ce qui part, et tes commentaires restent chez toi."],
+        ["new", "Échanges : « Comparer une liste ». Colle celle de l'autre, et l'app montre ce qu'il a que tu cherches et ce que tu as qu'il cherche. Coche, et l'échange est prêt."],
+        ["new", "txSwap dans le navigateur : txswap.pages.dev ouvre la même app, sans le scan et sans rien installer. Après une première visite, elle marche aussi sans réseau."],
+        ["new", "Les coffrets ont leur photo, pour plus de 2 000 d'entre eux. Tu peux aussi mettre la tienne."],
+        ["new", "Texte libre : une catégorie avec son icône, 37 au choix ou les tiennes, une photo, et plusieurs exemplaires sur une même ligne. Tes photos ne passent pas par la synchro."],
+        ["new", "Mes cartes : un bouton « Filtres » réunit type, langue, rareté, extension, prix et exemplaires. Il ne propose que ce que ta liste contient."],
+        ["new", "Échanges : une loupe retrouve un échange par la personne, une carte ou un article."],
+        ["new", "Échanges : « Bilan par personne » additionne tes échanges conclus avec chacun, et dit qui a reçu plus."],
+        ["better", "Près de 3 900 cartes de plus ont leur illustration, surtout des japonaises."],
+        ["better", "Récap en image : les coffrets y sont avec leur photo, comme les cartes."],
+        ["better", "Synchro : mets à jour tous tes appareils. Ceux restés en 0.15.0 attendent leur mise à jour pour se synchroniser, sans rien perdre."],
+      ],
+    },
     {
       version: "0.15.0",
       date: "2026-12-23",

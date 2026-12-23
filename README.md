@@ -15,7 +15,8 @@ La dernière version est sur la page **[Releases](https://github.com/txreplay/tx
 dans la section *Assets* (`txswap-x.y.z.apk`).
 
 - Android **8.0** minimum, processeur 64 bits ARM (`arm64-v8a`) : presque tous les téléphones sortis depuis 2017.
-- Gratuit, sans compte, sans pub. Pas encore disponible sur iPhone (en préparation).
+- Gratuit, sans pub, sans compte obligatoire. Aussi sur iPhone, avec SideStore ou AltStore : voir [le site](https://txreplay.github.io/txswap-releases/#installer-ios).
+- Sans rien installer : **[txswap.pages.dev](https://txswap.pages.dev)**, la même app dans le navigateur, sans le scan.
 
 ## Installer
 

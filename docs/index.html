@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>txSwap — l'échange de cartes Pokémon, réglé à la table</title>
-  <meta name="description" content="txSwap scanne les cartes Pokémon posées sur la table, les reconnaît hors-ligne, les cote sur Cardmarket et calcule l'écart de l'échange. Application gratuite pour Android et iPhone, sans compte.">
+  <meta name="description" content="txSwap scanne les cartes Pokémon posées sur la table, les reconnaît hors-ligne, les cote sur Cardmarket et calcule l'écart de l'échange. Application gratuite pour Android, iPhone et navigateur, sans compte obligatoire.">
   <meta name="theme-color" content="#0B0C0E">
   <meta name="color-scheme" content="dark">
 
@@ -12,7 +12,7 @@
   <meta property="og:locale" content="fr_FR">
   <meta property="og:site_name" content="txSwap">
   <meta property="og:title" content="txSwap — scanne, cote, équilibre">
-  <meta property="og:description" content="L'échange de cartes Pokémon, réglé à la table. Reconnaissance 100 % hors-ligne, cote Cardmarket, écart recalculé à chaque coche. Android et iPhone, gratuit.">
+  <meta property="og:description" content="L'échange de cartes Pokémon, réglé à la table. Reconnaissance 100 % hors-ligne, cote Cardmarket, écart recalculé à chaque coche. Android, iPhone et web, gratuit.">
   <link rel="canonical" href="https://txreplay.github.io/txswap-releases/">
   <meta property="og:url" content="https://txreplay.github.io/txswap-releases/">
   <meta property="og:image" content="https://txreplay.github.io/txswap-releases/img/og.png">
@@ -24,7 +24,7 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preload" href="fonts/space-grotesk-bold.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/jetbrains-mono-regular.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/style.css?v=4">
+  <link rel="stylesheet" href="css/style.css?v=5">
   <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
@@ -54,7 +54,7 @@
       <div class="hero-copy">
         <p class="eyebrow reveal">
           <span class="dot" aria-hidden="true"></span>
-          Android · iPhone · gratuit · <span data-latest="version">v0.15.0</span>
+          Android · iPhone · web · gratuit · <span data-latest="version">v0.16.0</span>
         </p>
         <h1 class="reveal">L'échange de cartes,<br><em>réglé à la table.</em></h1>
         <p class="lead reveal">
@@ -70,7 +70,7 @@
           <a class="btn btn-ghost" href="#installer">Comment l'installer</a>
         </div>
         <p class="hero-meta mono reveal">
-          Android 8.0+ · <span data-latest="size">43 Mo</span> · iPhone&nbsp;: <a href="#installer-ios">SideStore ou AltStore</a>
+          Android 8.0+ · <span data-latest="size">44 Mo</span> · iPhone&nbsp;: <a href="#installer-ios">SideStore ou AltStore</a> · <a href="https://txswap.pages.dev">Ouvrir dans le navigateur</a>
         </p>
       </div>
 
@@ -108,10 +108,10 @@
     <!-- ================= CHIFFRES ================= -->
     <section class="stats wrap" aria-label="En bref">
       <dl>
-        <div><dt>cartes embarquées</dt><dd class="mono">54 848</dd></div>
+        <div><dt>cartes embarquées</dt><dd class="mono">55 950</dd></div>
         <div><dt>langues lues</dt><dd class="mono">FR · EN · JP</dd></div>
         <div><dt>images analysées par seconde</dt><dd class="mono">~5</dd></div>
-        <div><dt>compte, serveur, abonnement</dt><dd class="mono">0</dd></div>
+        <div><dt>pub, traceur, abonnement</dt><dd class="mono">0</dd></div>
       </dl>
     </section>
 
@@ -179,30 +179,62 @@
             <li><strong>Deux côtés, deux noms.</strong> Ton nom et celui de la personne en face, totaux et écart en direct.</li>
             <li><strong>Sur la table, ou retenue.</strong> Une carte décochée reste visible mais sort de l'écart.</li>
             <li><strong>Prix convenu.</strong> Proposé à la cote arrondie au demi-euro, avec des raccourcis à 100, 90, 80 et 70&nbsp;%.</li>
-            <li><strong>Produit libre.</strong> Un booster, un display, une protection&nbsp;: tout ce qui n'est pas une carte.</li>
-            <li><strong>Récap partageable.</strong> En texte, ou en image avec les vignettes des cartes.</li>
+            <li><strong>Coffrets et accessoires.</strong> Les coffrets ont leur cote, et souvent leur photo&nbsp;; un classeur ou des sleeves se saisissent en texte libre.</li>
+            <li><strong>Combler l'écart.</strong> En cash, ou avec celles de tes cartes qui tombent au plus près.</li>
+            <li><strong>Bilan par personne.</strong> Tes échanges conclus avec chacun, additionnés&nbsp;: qui a reçu plus, et de combien.</li>
+            <li><strong>Récap partageable.</strong> En texte, ou en image avec les vignettes des cartes et les photos des coffrets.</li>
           </ul>
         </article>
 
         <article class="fgroup reveal">
           <h3 class="fgroup-title mono">Recherche &amp; confort</h3>
           <ul>
-            <li><strong>Par extension.</strong> Tape le numéro, choisis l'extension parmi les 186 séries françaises, classées par bloc et par date.</li>
+            <li><strong>Par extension.</strong> Tape le numéro, choisis l'extension parmi les 190 séries françaises, classées par bloc et par date.</li>
             <li><strong>Par rareté.</strong> Jusqu'aux Pikachu Rare du set 30&nbsp;ans, avec la cote sur chaque ligne.</li>
             <li><strong>Fiche à feuilleter.</strong> Un glissement passe d'un résultat au suivant.</li>
             <li><strong>Sombre ou clair.</strong> Le thème suit celui du téléphone.</li>
             <li><strong>Catalogue à jour.</strong> Les nouvelles extensions arrivent depuis les réglages, d'un geste.</li>
           </ul>
         </article>
+
+        <article class="fgroup reveal">
+          <h3 class="fgroup-title mono">Tes listes</h3>
+          <ul>
+            <li><strong>À échanger, recherchées.</strong> Deux listes à la cote du jour, avec le nombre d'exemplaires. Une carte échangée quitte la sienne.</li>
+            <li><strong>À partager.</strong> En texte ou en image, avec ou sans les prix. Tes commentaires restent chez toi.</li>
+            <li><strong>À comparer.</strong> Colle la liste de l'autre&nbsp;: l'app montre ce qu'il a que tu cherches, et l'inverse, puis en fait un échange.</li>
+            <li><strong>À filtrer.</strong> Type, langue, rareté, extension, prix, exemplaires en plus.</li>
+          </ul>
+        </article>
+
+        <article class="fgroup reveal">
+          <h3 class="fgroup-title mono">Tes appareils</h3>
+          <ul>
+            <li><strong>Synchro, si tu veux.</strong> Avec un compte Google, tes échanges, tes listes et tes prix passent d'un appareil à l'autre.</li>
+            <li><strong>Dans le navigateur aussi.</strong> <a href="https://txswap.pages.dev">La version web</a> fait tout sauf scanner, et s'ouvre sans réseau après une première visite.</li>
+            <li><strong>Sans compte, tout marche.</strong> Rien n'est réservé à ceux qui se connectent.</li>
+            <li><strong>Sauvegarde dans un fichier.</strong> À ranger où tu veux, avec tes photos si tu le choisis.</li>
+          </ul>
+        </article>
       </div>
 
       <figure class="recap reveal">
-        <img src="img/recap.webp" width="1080" height="1143" loading="lazy"
-             alt="Récapitulatif en image d'un échange avec Camille : quatre cartes côté Moi pour 171,22 €, deux côté Camille pour 265,18 €, écart de 93,96 €.">
+        <img src="img/recap.webp" width="1080" height="1128" loading="lazy"
+             alt="Récapitulatif en image d'un échange avec Camille : trois cartes et un coffret côté Moi pour 258,82 €, deux cartes côté Camille pour 295,92 €, écart de 37,10 €.">
         <figcaption>
           <p class="kicker mono">Le récap en image</p>
-          <p>Généré par l'app à la fin de l'échange, prêt à envoyer à l'autre joueur&nbsp;: les cartes
-            retenues de chaque côté, leur prix et l'écart final.</p>
+          <p>Généré par l'app à la fin de l'échange, prêt à envoyer à l'autre joueur&nbsp;: les articles
+            retenus de chaque côté, leur prix et l'écart final.</p>
+        </figcaption>
+      </figure>
+
+      <figure class="recap reveal">
+        <img src="img/liste.webp" width="1080" height="1320" loading="lazy"
+             alt="La liste « À échanger » en image : 17 articles pour 1735,41 €, cartes, coffrets, classeur et sleeves, chacun avec son prix.">
+        <figcaption>
+          <p class="kicker mono">Ta liste en image</p>
+          <p>Ce que tu proposes ou ce que tu cherches, tel que tu l'as filtré, avec ou sans les prix. En texte, l'autre
+            joueur la colle dans txSwap, et l'app trouve ce que vous avez en commun.</p>
         </figcaption>
       </figure>
     </section>
@@ -213,7 +245,7 @@
         <header class="section-head">
           <p class="kicker mono">03 — Captures</p>
           <h2>En situation.</h2>
-          <p class="section-sub">Captures réelles de la version <span data-latest="version">v0.15.0</span>. Touche une image pour l'agrandir.</p>
+          <p class="section-sub">Captures réelles de la version <span data-latest="version">v0.16.0</span>. Touche une image pour l'agrandir.</p>
         </header>
       </div>
       <div class="gallery" tabindex="0" aria-label="Galerie de captures, défilement horizontal">
@@ -225,9 +257,27 @@
         </figure>
         <figure class="shot">
           <button class="phone" type="button" data-zoom>
-            <img src="img/echange.webp" width="720" height="1600" loading="lazy" alt="Un échange en cours : quatre cartes côté Moi, totaux et écart en haut.">
+            <img src="img/echange.webp" width="720" height="1600" loading="lazy" alt="Un échange en cours : trois cartes et un coffret côté Moi, totaux et écart en haut.">
           </button>
           <figcaption><b>Échange</b> Totaux, écart, et ce qui est retenu.</figcaption>
+        </figure>
+        <figure class="shot">
+          <button class="phone" type="button" data-zoom>
+            <img src="img/mes-cartes.webp" width="720" height="1600" loading="lazy" alt="Mes cartes, liste À échanger : 17 articles, cartes et coffret avec leur photo, un classeur avec son icône.">
+          </button>
+          <figcaption><b>Mes cartes</b> Cartes, coffrets et accessoires, à la cote du jour.</figcaption>
+        </figure>
+        <figure class="shot">
+          <button class="phone" type="button" data-zoom>
+            <img src="img/comparer.webp" width="720" height="1600" loading="lazy" alt="Comparaison avec Léa : trois articles qu'elle a et que tu cherches, trois que tu as et qu'elle cherche.">
+          </button>
+          <figcaption><b>Comparer</b> Sa liste collée, ce que vous avez en commun.</figcaption>
+        </figure>
+        <figure class="shot">
+          <button class="phone" type="button" data-zoom>
+            <img src="img/filtres.webp" width="720" height="1600" loading="lazy" alt="Les filtres de Mes cartes : type, langue, rareté, extension, prix et exemplaires.">
+          </button>
+          <figcaption><b>Filtres</b> Seulement ce que ta liste contient.</figcaption>
         </figure>
         <figure class="shot">
           <button class="phone" type="button" data-zoom>
@@ -243,21 +293,21 @@
         </figure>
         <figure class="shot">
           <button class="phone" type="button" data-zoom>
-            <img src="img/recherche.webp" width="720" height="1600" loading="lazy" alt="Recherche Mew-ex : chaque résultat avec sa vignette et sa cote.">
+            <img src="img/recherche.webp" width="720" height="1600" loading="lazy" alt="Recherche Noctali : chaque résultat avec sa vignette et sa cote.">
           </button>
           <figcaption><b>Recherche</b> Nom, numéro, rareté, extension.</figcaption>
+        </figure>
+        <figure class="shot">
+          <button class="phone" type="button" data-zoom>
+            <img src="img/bilan.webp" width="720" height="1600" loading="lazy" alt="Bilan par personne : Léa a reçu 6,30 € de plus, tu as reçu 7,50 € de plus avec Camille, équilibré avec Marc.">
+          </button>
+          <figcaption><b>Bilan</b> Avec chacun, qui a reçu plus.</figcaption>
         </figure>
         <figure class="shot">
           <button class="phone" type="button" data-zoom>
             <img src="img/echange-clair.webp" width="720" height="1600" loading="lazy" alt="Le même échange, côté Camille, en thème clair.">
           </button>
           <figcaption><b>Thème clair</b> Pour les tables en plein jour.</figcaption>
-        </figure>
-        <figure class="shot">
-          <button class="phone" type="button" data-zoom>
-            <img src="img/reglages.webp" width="720" height="1600" loading="lazy" alt="Réglages : ton nom, langue de lecture, valeur de référence et clé TCGGO.">
-          </button>
-          <figcaption><b>Réglages</b> Ton nom, ta valeur de référence, ta clé TCGGO.</figcaption>
         </figure>
       </div>
     </section>
@@ -266,20 +316,25 @@
     <section class="section wrap privacy" id="vie-privee">
       <header class="section-head">
         <p class="kicker mono">04 — Vie privée</p>
-        <h2>Ce qui se passe sur ton téléphone y reste.</h2>
+        <h2>Ce qui se passe sur ton téléphone y reste, sauf si tu en décides autrement.</h2>
       </header>
       <div class="privacy-grid">
         <ul class="checklist reveal">
-          <li>Pas de compte, pas d'inscription.</li>
+          <li>Pas de compte obligatoire&nbsp;: l'app marche en entier sans se connecter.</li>
           <li>Pas de pub, pas de traceur, pas de statistiques d'usage.</li>
           <li>La caméra et la reconnaissance fonctionnent sans réseau&nbsp;: aucune image n'est envoyée.</li>
-          <li>Tes échanges sont stockés sur l'appareil, nulle part ailleurs.</li>
+          <li>Tes échanges sont stockés sur l'appareil. Ils ne passent en ligne que si tu actives la synchro.</li>
+          <li>Les photos que tu ajoutes à tes articles ne passent jamais par la synchro.</li>
         </ul>
         <div class="privacy-note reveal">
           <p class="mono kicker">Ce qui passe par le réseau</p>
           <p>Seulement les cotes (via <a href="https://tcgdex.dev" rel="noopener">TCGdex</a>) et les
-            illustrations des cartes. Si tu actives TCGGO, l'app l'interroge aussi, avec ta clé, quand tu appuies
+            illustrations des cartes et des coffrets, et le catalogue quand il change. Si tu actives TCGGO, l'app l'interroge aussi, avec ta clé, quand tu appuies
             sur le bouton. Sans connexion, tout le reste fonctionne.</p>
+          <p class="mono kicker">Avec la synchro</p>
+          <p>Facultative, avec un compte Google. Tes échanges, tes listes et tes prix sont alors gardés sur le serveur de
+            txSwap, sans chiffrement de bout en bout&nbsp;: qui gère le serveur peut les lire. Tu peux supprimer ton compte
+            depuis l'app&nbsp;; tes données restent sur l'appareil.</p>
           <p class="mono kicker">Et ce site&nbsp;?</p>
           <p>Aucun cookie. Il demande seulement à GitHub le numéro de la dernière version.</p>
         </div>
@@ -290,28 +345,29 @@
     <section class="section wrap" id="telecharger">
       <header class="section-head">
         <p class="kicker mono">05 — Télécharger</p>
-        <h2>Gratuit, sur Android et iPhone, depuis GitHub.</h2>
+        <h2>Gratuit, sur Android, sur iPhone et dans ton navigateur.</h2>
         <p class="section-sub">txSwap n'est ni sur le Play Store ni sur l'App Store&nbsp;: l'APK signé et
-          l'app iOS sont publiés sur <a href="https://github.com/txreplay/txswap-releases/releases" rel="noopener">github.com/txreplay/txswap-releases</a>.</p>
+          l'app iOS sont publiés sur <a href="https://github.com/txreplay/txswap-releases/releases" rel="noopener">github.com/txreplay/txswap-releases</a>.
+          La version web s'ouvre sans rien installer.</p>
       </header>
 
       <div class="download">
         <div class="dl-card reveal">
           <div class="dl-main">
             <p class="mono dl-label">Dernière version</p>
-            <p class="dl-version"><span data-latest="version">v0.15.0</span></p>
+            <p class="dl-version"><span data-latest="version">v0.16.0</span></p>
             <p class="mono dl-meta">
-              <span data-latest="date">23 décembre 2026</span> · <span data-latest="size">43 Mo</span> · Android 8.0+
+              <span data-latest="date">23 décembre 2026</span> · <span data-latest="size">44 Mo</span> · Android 8.0+
             </p>
-            <a class="btn btn-big" href="https://github.com/txreplay/txswap-releases/releases/download/v0.15.0/txswap-0.15.0.apk"
+            <a class="btn btn-big" href="https://github.com/txreplay/txswap-releases/releases/download/v0.16.0/txswap-0.16.0.apk"
                data-latest="apk">
               <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 20h16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              <span>Télécharger <span data-latest="file">txswap-0.15.0.apk</span></span>
+              <span>Télécharger <span data-latest="file">txswap-0.16.0.apk</span></span>
             </a>
             <div class="sha">
               <p class="mono dl-label">Empreinte SHA-256</p>
               <div class="sha-row">
-                <code data-latest="sha">47466e85da009238d77c7e718776738eaa85547454ac79b4ac85576eafd17f78</code>
+                <code data-latest="sha">b74e636597994ed2eb9384a59e92e11b6978550f3da9cf713beaf378936e2247</code>
                 <button class="copy mono" type="button" data-copy="sha">Copier</button>
               </div>
             </div>
@@ -325,12 +381,20 @@
           </div>
         </div>
 
-        <div class="ios reveal" id="ios">
+        <div class="dl-aside">
+        <div class="ios reveal" id="web">
           <span class="ios-badge mono">Nouveau</span>
+          <h3>Dans le navigateur</h3>
+          <p>La même app, sans le scan et sans rien installer. Sur téléphone, ajoute-la à l'écran d'accueil.</p>
+          <p class="ios-follow"><a href="https://txswap.pages.dev">Ouvrir txswap.pages.dev</a></p>
+        </div>
+
+        <div class="ios reveal" id="ios">
           <h3>Sur iPhone</h3>
           <p>L'app iOS s'installe avec SideStore ou AltStore, gratuits&nbsp;: ils la signent avec ton
             compte Apple. iOS 16 minimum.</p>
           <p class="ios-follow"><a href="#installer-ios">Voir l'installation sur iPhone</a></p>
+        </div>
         </div>
       </div>
 
@@ -350,8 +414,8 @@
           <details class="verify">
             <summary>Vérifier l'APK avant de l'installer</summary>
             <p>Compare l'empreinte du fichier téléchargé à celle affichée plus haut&nbsp;:</p>
-            <pre><code>shasum -a 256 <span data-latest="file">txswap-0.15.0.apk</span></code></pre>
-            <p>Sous Windows&nbsp;: <code>certutil -hashfile <span data-latest="file">txswap-0.15.0.apk</span> SHA256</code></p>
+            <pre><code>shasum -a 256 <span data-latest="file">txswap-0.16.0.apk</span></code></pre>
+            <p>Sous Windows&nbsp;: <code>certutil -hashfile <span data-latest="file">txswap-0.16.0.apk</span> SHA256</code></p>
           </details>
         </article>
 
@@ -459,6 +523,13 @@
             l'app avant&nbsp;: la désinstallation efface les échanges enregistrés.</p>
         </details>
         <details>
+          <summary>Et sans rien installer&nbsp;?</summary>
+          <p><a href="https://txswap.pages.dev">txswap.pages.dev</a> ouvre la même app dans le navigateur, sur ordinateur comme sur téléphone.
+            Il n'y manque que le scan&nbsp;: les cartes s'ajoutent par la recherche ou en collant une liste. Tes échanges y sont
+            gardés par le navigateur, à part de ceux de l'app, sauf si tu actives la synchro. Effacer les données du
+            navigateur les efface aussi.</p>
+        </details>
+        <details>
           <summary>Et sur iPhone&nbsp;?</summary>
           <p>Oui, à partir d'iOS 16, hors App Store&nbsp;: voir <a href="#installer-ios">l'installation sur iPhone</a>.
             La reconnaissance y passe par celle d'Apple plutôt que par celle de Google&nbsp;; elle a été
@@ -556,7 +627,7 @@
     <button type="button" class="lightbox-close" aria-label="Fermer">×</button>
   </dialog>
 
-  <script src="js/releases.js?v=14"></script>
+  <script src="js/releases.js?v=15"></script>
   <script src="js/main.js?v=3"></script>
 </body>
 </html>

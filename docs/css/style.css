@@ -374,6 +374,7 @@ h3 { margin: 0; font-size: 1.25rem; letter-spacing: -0.01em; }
 /* ---------------- Télécharger ---------------- */
 
 .download { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 0.7fr); gap: 16px; }
+.dl-aside { display: grid; gap: 16px; }
 .dl-card {
   display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 32px; align-items: center;
   padding: clamp(24px, 4vw, 40px);
@@ -426,6 +427,8 @@ h3 { margin: 0; font-size: 1.25rem; letter-spacing: -0.01em; }
   content: ""; position: absolute; right: -28px; top: -24px; width: 120px; height: 220px;
   border: 2px solid var(--line); border-radius: 26px; transform: rotate(12deg);
 }
+/* Deux cartes l'une sur l'autre sont moins hautes : la silhouette remonte pour ne pas passer sur le texte. */
+.dl-aside .ios::after { top: -140px; }
 .ios-badge {
   align-self: flex-start; margin-bottom: auto; padding: 6px 10px;
   border: 1px solid var(--lime); border-radius: 999px; color: var(--lime);
