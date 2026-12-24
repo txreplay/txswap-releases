@@ -24,7 +24,7 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preload" href="fonts/space-grotesk-bold.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/jetbrains-mono-regular.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/style.css?v=5">
+  <link rel="stylesheet" href="css/style.css?v=6">
   <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
@@ -54,7 +54,7 @@
       <div class="hero-copy">
         <p class="eyebrow reveal">
           <span class="dot" aria-hidden="true"></span>
-          Android · iPhone · web · gratuit · <span data-latest="version">v0.18.0</span>
+          Android · iPhone · web · gratuit · <span data-latest="version">v0.19.0</span>
         </p>
         <h1 class="reveal">L'échange de cartes,<br><em>réglé à la table.</em></h1>
         <p class="lead reveal">
@@ -245,7 +245,7 @@
         <header class="section-head">
           <p class="kicker mono">03 — Captures</p>
           <h2>En situation.</h2>
-          <p class="section-sub">Captures réelles de la version <span data-latest="version">v0.18.0</span>. Touche une image pour l'agrandir.</p>
+          <p class="section-sub">Captures réelles de la version <span data-latest="version">v0.19.0</span>. Touche une image pour l'agrandir.</p>
         </header>
       </div>
       <div class="gallery" tabindex="0" aria-label="Galerie de captures, défilement horizontal">
@@ -329,9 +329,14 @@
         <div class="privacy-note reveal">
           <p class="mono kicker">Ce qui passe par le réseau</p>
           <p>Les cotes (via <a href="https://tcgdex.dev" rel="noopener">TCGdex</a>) et les
-            illustrations des cartes et des coffrets, et le catalogue quand il change. Si tu actives TCGGO, l'app l'interroge aussi, avec ta clé, quand tu appuies
+            illustrations des cartes et des coffrets, et le catalogue quand il change. Si tu ajoutes une clé TCGGO, l'app l'interroge aussi quand tu appuies
             sur le bouton. Sur Android, l'app demande aussi à GitHub, une fois par jour, s'il existe une nouvelle version.
             Sans connexion, tout le reste fonctionne.</p>
+          <p class="mono kicker">Les prix TCGGO partagés</p>
+          <p>Quand tu ouvres une carte, une liste ou un échange, l'app demande au serveur de txSwap les prix TCGGO déjà
+            demandés par d'autres. Il reçoit la référence de ces cartes, sans ton compte, et ne l'enregistre pas. Si tu es
+            connecté, les prix que tu obtiens avec ta clé y sont envoyés pour tous&nbsp;: rien n'indique qu'ils viennent de
+            toi, et ils restent si tu supprimes ton compte. Ta clé, elle, n'y va jamais.</p>
           <p class="mono kicker">Avec la synchro</p>
           <p>Facultative, avec un compte Google. Tes échanges, tes listes et tes prix sont alors gardés sur le serveur de
             txSwap, sans chiffrement de bout en bout&nbsp;: qui gère le serveur peut les lire. Tu peux supprimer ton compte
@@ -356,19 +361,19 @@
         <div class="dl-card reveal">
           <div class="dl-main">
             <p class="mono dl-label">Dernière version</p>
-            <p class="dl-version"><span data-latest="version">v0.18.0</span></p>
+            <p class="dl-version"><span data-latest="version">v0.19.0</span></p>
             <p class="mono dl-meta">
-              <span data-latest="date">23 décembre 2026</span> · <span data-latest="size">44 Mo</span> · Android 8.0+
+              <span data-latest="date">24 décembre 2026</span> · <span data-latest="size">44 Mo</span> · Android 8.0+
             </p>
-            <a class="btn btn-big" href="https://github.com/txreplay/txswap-releases/releases/download/v0.18.0/txswap-0.18.0.apk"
+            <a class="btn btn-big" href="https://github.com/txreplay/txswap-releases/releases/download/v0.19.0/txswap-0.19.0.apk"
                data-latest="apk">
               <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 20h16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              <span>Télécharger <span data-latest="file">txswap-0.18.0.apk</span></span>
+              <span>Télécharger <span data-latest="file">txswap-0.19.0.apk</span></span>
             </a>
             <div class="sha">
               <p class="mono dl-label">Empreinte SHA-256</p>
               <div class="sha-row">
-                <code data-latest="sha">b74e636597994ed2eb9384a59e92e11b6978550f3da9cf713beaf378936e2247</code>
+                <code data-latest="sha">57c74018cc32188b7ddc0e38555da85d87cc4901866e3eb39f5e5bc729d745f1</code>
                 <button class="copy mono" type="button" data-copy="sha">Copier</button>
               </div>
             </div>
@@ -415,8 +420,8 @@
           <details class="verify">
             <summary>Vérifier l'APK avant de l'installer</summary>
             <p>Compare l'empreinte du fichier téléchargé à celle affichée plus haut&nbsp;:</p>
-            <pre><code>shasum -a 256 <span data-latest="file">txswap-0.18.0.apk</span></code></pre>
-            <p>Sous Windows&nbsp;: <code>certutil -hashfile <span data-latest="file">txswap-0.18.0.apk</span> SHA256</code></p>
+            <pre><code>shasum -a 256 <span data-latest="file">txswap-0.19.0.apk</span></code></pre>
+            <p>Sous Windows&nbsp;: <code>certutil -hashfile <span data-latest="file">txswap-0.19.0.apk</span> SHA256</code></p>
           </details>
         </article>
 
@@ -510,8 +515,9 @@
           <summary>D'où viennent les prix&nbsp;?</summary>
           <p>De Cardmarket, via <a href="https://tcgdex.dev" rel="noopener">TCGdex</a>. C'est un instantané quotidien,
             toutes langues et tous états confondus. Tu choisis dans les réglages la valeur qui fait référence&nbsp;:
-            tendance, à partir de, moyenne sur 7 ou 30&nbsp;jours. En option, TCGGO donne l'offre la plus basse en
-            français ou en anglais, avec ta propre clé.</p>
+            tendance, à partir de, moyenne sur 7 ou 30&nbsp;jours. S'y ajoute, quand quelqu'un l'a demandée,
+            l'offre la plus basse en français ou en anglais, via TCGGO, avec la date où elle a été reçue. Tu la vois sans
+            clé&nbsp;; en demander de nouvelles prend ta propre clé.</p>
         </details>
         <details>
           <summary>Est-ce que txSwap gère ma collection&nbsp;?</summary>
@@ -628,7 +634,7 @@
     <button type="button" class="lightbox-close" aria-label="Fermer">×</button>
   </dialog>
 
-  <script src="js/releases.js?v=16"></script>
+  <script src="js/releases.js?v=17"></script>
   <script src="js/main.js?v=3"></script>
 </body>
 </html>

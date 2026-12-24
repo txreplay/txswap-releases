@@ -13,15 +13,26 @@ window.TXSWAP_RELEASES = {
   repo: "txreplay/txswap-releases",
 
   fallback: {
-    version: "0.18.0",
+    version: "0.19.0",
     date: "2026-12-24",
-    file: "txswap-0.18.0.apk",
+    file: "txswap-0.19.0.apk",
     size: 45758263,
-    sha256: "ceaa44d96543d72a6e0ac91bc22ec384eb17c9ee56d86f83655af304c32e1563",
+    sha256: "57c74018cc32188b7ddc0e38555da85d87cc4901866e3eb39f5e5bc729d745f1",
   },
 
   // kind : "new" (Nouveau), "better" (Amélioré), "fix" (Corrigé)
   changelog: [
+    {
+      version: "0.19.0",
+      date: "2026-12-24",
+      title: "Les prix TCGGO se partagent",
+      items: [
+        ["new", "Un prix TCGGO demandé par quelqu'un profite à tous : il s'affiche avec son âge quand tu ouvres une carte, une liste ou un échange, même sans clé."],
+        ["better", "Moins de requêtes sur ton forfait : une carte demandée depuis moins de 24 h, par toi ou par un autre, ne l'est pas de nouveau."],
+        ["better", "Échange en cours : à son ouverture, les prix TCGGO connus remplacent les cotes Cardmarket. Son total peut changer ; tes prix convenus et les échanges conclus ne bougent pas."],
+        ["better", "Avec un compte, les prix que tu reçois sont partagés, sans dire de qui ils viennent. Sans compte, l'app lit seulement ceux des autres."],
+      ],
+    },
     {
       version: "0.18.0",
       date: "2026-12-24",
