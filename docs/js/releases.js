@@ -13,15 +13,46 @@ window.TXSWAP_RELEASES = {
   repo: "txreplay/txswap-releases",
 
   fallback: {
-    version: "0.16.0",
-    date: "2026-12-23",
-    file: "txswap-0.16.0.apk",
-    size: 45741771,
-    sha256: "b74e636597994ed2eb9384a59e92e11b6978550f3da9cf713beaf378936e2247",
+    version: "0.18.0",
+    date: "2026-12-24",
+    file: "txswap-0.18.0.apk",
+    size: 45758263,
+    sha256: "ceaa44d96543d72a6e0ac91bc22ec384eb17c9ee56d86f83655af304c32e1563",
   },
 
   // kind : "new" (Nouveau), "better" (Amélioré), "fix" (Corrigé)
   changelog: [
+    {
+      version: "0.18.0",
+      date: "2026-12-24",
+      title: "Les mises à jour, sans quitter l'app",
+      items: [
+        ["new", "Android : txSwap annonce les nouvelles versions en haut des Réglages, les télécharge et les installe. Rien ne part sans ton appui, et Android te demande toujours de confirmer."],
+        ["new", "« Voir les nouveautés » mène ici, pour savoir ce qui change avant d'installer."],
+        ["better", "Obtainium continue de marcher : prends la mise à jour d'un côté ou de l'autre."],
+      ],
+    },
+    {
+      version: "0.17.1",
+      date: "2026-12-24",
+      title: "Tes données mieux gardées",
+      items: [
+        ["better", "iPhone : ta connexion et ta clé RapidAPI sont maintenant dans le trousseau chiffré. Si tu changes d'iPhone, il faudra te reconnecter et ressaisir ta clé."],
+        ["better", "Android : une app à qui tu as envoyé une image ne peut plus lire les suivantes."],
+        ["better", "Coller une liste : jusqu'à 50 000 caractères, et 500 cartes ajoutées à la fois. Au-delà, l'app te le dit."],
+        ["fix", "Un fichier de sauvegarde abîmé ou démesuré ne fait plus planter l'app."],
+      ],
+    },
+    {
+      version: "0.17.0",
+      date: "2026-12-24",
+      title: "Une connexion plus sûre",
+      items: [
+        ["better", "Android : la connexion avec Google revient dans txSwap par un lien réservé à l'app. À la fin, touche « Revenir dans txSwap »."],
+        ["better", "Mets à jour tes appareils : une version plus ancienne reste connectée, mais ne peut plus ouvrir de nouvelle connexion."],
+        ["fix", "L'app ignore un catalogue ou des cotes dont la date est impossible."],
+      ],
+    },
     {
       version: "0.16.0",
       date: "2026-12-23",
